@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.form-caption {
+    display: flex;
+    justify-content: center;
+    font-size: clamp(.6rem, 1.5vw + 1rem, 2rem);
+    color: #ff2e2e;
+    margin-top: 3rem;
+}
+
+/* .form-hr {
+    margin-bottom: 3rem;
+    width: 10rem;
+    height: 0.2rem;
+    margin-left: 11.5rem;
+    background-color: #ff2e2e;
+    border: none;
+} */
+
+
+
+.all-loaders {
+    max-width: 50rem;
+    min-width: 20rem;
+    margin: 0 auto;
+}
+
+.loader-form {
+    display: flex;
+    flex-direction: row;
+}
+
+label {
+    margin-right: 3rem;
+    width: 10rem;
+    
+}
+
+input {
+    width: 100%;
+    height: 3rem;
+    background-color: #cccccc; 
+    font-size: 1.2rem;
+}
+
+
+.message-add {
+    width: 100%;
+    height: 8rem;
+    background-color: #cccccc; 
+    font-size: 1.2rem;
+}
+
+.container-btn {
+    display: flex;
+    gap: 2rem;
+}
+

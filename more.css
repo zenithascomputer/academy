@@ -1,0 +1,15 @@
+.more-p {
+    width: 1rem 1rem;
+    padding: 1rem 3rem;
+    font-size: 1rem;
+    background-color: #ff2e2e;
+    border: 1px solid white;
+    color: white;
+    margin-top: 1rem;
+}
+
+.more-p:hover {
+    transform: translateY(-8px);
+      border-color: #ff2e2e;
+      box-shadow: 0 10px 30px rgba(255, 46, 46, 0.2);
+}

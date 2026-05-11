@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zenithas | About Us</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="header.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0d0d0d;
+      color: #ffffff;
+      line-height: 1.8;
+    }
+
+    .hero {
+      min-height: 100vh;
+      /* background: linear-gradient(135deg, rgba(0,0,0,0.92), rgba(90,0,0,0.9)),
+      url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat; */
+    background:
+    linear-gradient(
+    135deg,
+    rgba(5,5,16,0.96),
+    rgba(20,0,31,0.92),
+    rgba(122,0,40,0.88),
+    rgba(255,0,60,0.82)
+    ),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero-content {
+      max-width: 900px;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      margin-bottom: 20px;
+      color: #ff2e2e;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #f0f0f0;
+      margin-bottom: 35px;
+    }
+
+    .hero-btn {
+      display: inline-block;
+      padding: 14px 35px;
+      background: #ff2e2e;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 40px;
+      font-weight: 600;
+      transition: 0.4s ease;
+      box-shadow: 0 5px 20px rgba(255, 46, 46, 0.4);
+    }
+
+    .hero-btn:hover {
+      background: #ffffff;
+      color: #000;
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 100px 10%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title h2 {
+      font-size: 2.8rem;
+      color: #ff2e2e;
+      margin-bottom: 15px;
+    }
+
+    .section-title p {
+      color: #cfcfcf;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .about {
+      background: #121212;
+    }
+
+    .about-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 50px;
+      align-items: center;
+    }
+
+    .about-text h3 {
+      color: #ffffff;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .about-text p {
+      color: #d5d5d5;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    .about-image img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(255, 0, 0, 0.2);
+    }
+
+
+    .values {
+      background: #0d0d0d;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .value-card {
+      background: #161616;
+      padding: 35px 25px;
+      border-radius: 18px;
+      transition: 0.4s ease;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .value-card:hover {
+      transform: translateY(-8px);
+      border-color: #ff2e2e;
+      box-shadow: 0 10px 30px rgba(255, 46, 46, 0.2);
+    }
+
+    .value-card h3 {
+      color: #ff2e2e;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+    }
+
+    .value-card p {
+      color: #d9d9d9;
+      font-size: 0.95rem;
+    }
+
+    .strategy {
+      background: linear-gradient(to bottom, #121212, #0d0d0d);
+    }
+
+    .strategy-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .strategy-box {
+      background: rgba(255,255,255,0.03);
+      padding: 30px;
+      border-left: 4px solid #ff2e2e;
+      border-radius: 15px;
+      transition: 0.4s ease;
+    }
+
+    .strategy-box:hover {
+      background: rgba(255,255,255,0.05);
+      transform: scale(1.02);
+    }
+
+    .strategy-box h3 {
+      color: #ffffff;
+      margin-bottom: 15px;
+      font-size: 1.3rem;
+    }
+
+    .strategy-box p {
+      color: #cccccc;
+      font-size: 0.95rem;
+    }
+
+    .proficiency {
+      background: #141414;
+      text-align: center;
+    }
+
+    .proficiency-content {
+      max-width: 950px;
+      margin: auto;
+    }
+
+    .proficiency-content p {
+      color: #dddddd;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 30px 20px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
+    footer p {
+      color: #aaa;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.8rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .section-title h2 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    
+   <header class="header">
+
+        <div class="div">
+          <div class="head-container">
+      <a href="#"><div class="z-logo"><img src="thumbnails/ZENITHAS-LOGO.png" alt=""></div></a>
+      <a href="#" class="header_link">Zenithas Computer Academy</a>
+    </div>
+
+            
+            <nav class="nav">
+                <ul class="list_name">
+                    <a href="home.html"><li class="names">Home</li></a>
+                    <a href="about-us-4ps.html"><li class="names">About Us</li> </a>
+                    <!-- <a href="more.html"><div id="#more" class="four-ps"><p>Our 4Ps</p></div></a></div> -->
+                    <a href="services.html"><li class="names">Services</li></a>
+                    <a href="courses.html"><li class="names">Courses</li></a>
+                    <a href="contact.html"><li class="names">Contact</li></a>
+                </ul>
+            </nav>
+
+
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </header>
+
+    
+    <div class="hero-content">
+      <h1>Zenithas Computer Academy</h1>
+      <p>
+        Empowering the next generation of digital professionals through innovation,
+        proficiency, productivity, and strategic technology-driven education.
+      </p>
+      <a href="#about" class="hero-btn">Explore More</a>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="section-title">
+      <h2>About Us</h2>
+      <p>
+        Building excellence through advanced computer education, innovation, and practical skill development.
+      </p>
+    </div>
+
+    <div class="about-content">
+      <div class="about-text">
+        <h3>Who We Are</h3>
+        <p>
+          Zenithas is a forward-thinking computer academy founded on dynamic educational and technological principles.
+          We are committed to equipping students and clients with industry-relevant digital skills, professional
+          competence, and practical experience that prepare them for success in a rapidly evolving technological world.
+        </p>
+
+        <p>
+          Our institution combines modern learning methodologies, updated software technologies, and hands-on practical
+          training to create a highly engaging and productive learning environment. We focus on empowering individuals
+          with the confidence, creativity, and technical expertise required to thrive in both academic and professional spaces.
+        </p>
+
+        <p>
+          Through excellence-driven instruction, strategic planning, and continuous innovation, we strive to bridge the
+          gap between theoretical knowledge and real-world application, ensuring that every learner develops the skills
+          necessary to compete globally in the digital economy.
+        </p>
+      </div>
+
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=1200&auto=format&fit=crop" alt="Computer Academy">
+      </div>
+    </div>
+  </section>
+
+  <section class="values">
+    <div class="section-title">
+      <h2>Our Core Values</h2>
+      <p>
+        The foundational principles that guide our educational philosophy and service delivery.
+      </p>
+    </div>
+
+    <div class="values-grid">
+      <div class="value-card">
+        <h3>Excellence</h3>
+        <p>
+          We maintain high standards in teaching, innovation, and service delivery to ensure outstanding learning outcomes.
+        </p>
+      </div>
+
+      <div class="value-card">
+        <h3>Productivity</h3>
+        <p>
+          We utilize efficient systems, structured learning methods, and modern technologies to maximize growth and performance.
+        </p>
+      </div>
+
+      <div class="value-card">
+        <h3>Proficiency</h3>
+        <p>
+          We empower learners with practical skills, certifications, and advanced digital competencies for global competitiveness.
+        </p>
+      </div>
+
+      <div class="value-card">
+        <h3>Integrity</h3>
+        <p>
+          We promote ethical conduct, professionalism, transparency, and accountability in all our operations.
+        </p>
+      </div>
+
+      <div class="value-card">
+        <h3>Innovation</h3>
+        <p>
+          We embrace modern technologies and creative teaching approaches that enhance learning and adaptability.
+        </p>
+      </div>
+
+      <div class="value-card">
+        <h3>Diversity & Inclusion</h3>
+        <p>
+          We foster an inclusive environment that respects cultural diversity, collaboration, and equal opportunities.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="strategy">
+    <div class="section-title">
+      <h2>Our Strategy</h2>
+      <p>
+        A strategic approach focused on technology integration, productivity, and long-term student success.
+      </p>
+    </div>
+
+    <div class="strategy-container">
+      <div class="strategy-box">
+        <h3>Strategic Planning</h3>
+        <p>
+          We implement carefully structured academic and technical programs designed to meet current and future technological demands.
+        </p>
+      </div>
+
+      <div class="strategy-box">
+        <h3>Practical-Based Learning</h3>
+        <p>
+          Our training emphasizes hands-on experience, project development, and real-world simulations for effective skill mastery.
+        </p>
+      </div>
+
+      <div class="strategy-box">
+        <h3>Modern Technology Integration</h3>
+        <p>
+          We leverage updated software, modern computing systems, and digital tools to provide industry-standard learning experiences.
+        </p>
+      </div>
+
+      <div class="strategy-box">
+        <h3>Performance Evaluation</h3>
+        <p>
+          Continuous assessments, feedback systems, and progress monitoring help ensure excellence and measurable improvement.
+        </p>
+      </div>
+
+      <div class="strategy-box">
+        <h3>Customer Satisfaction</h3>
+        <p>
+          We prioritize responsive support, quality service delivery, and personalized learning experiences for every student and client.
+        </p>
+      </div>
+
+      <div class="strategy-box">
+        <h3>Continuous Improvement</h3>
+        <p>
+          We continuously upgrade our curriculum, systems, and instructional methods to remain aligned with global digital advancements.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="proficiency">
+    <div class="section-title">
+      <h2>Commitment to Proficiency</h2>
+    </div>
+
+    <div class="proficiency-content">
+      <p>
+        We prioritize proficiency by empowering our students and clients with industry-relevant certifications,
+        hands-on practical experience, and advanced digital competencies that align with global technological standards.
+        Our training programs are carefully structured to ensure mastery of essential and emerging computer skills,
+        enabling learners to apply knowledge effectively in real-world environments.
+      </p>
+
+      <p>
+        Through immersive learning experiences, project-based assignments, and continuous skill assessments,
+        we ensure that every student develops a high level of technical competence and professional readiness.
+        We integrate modern tools, updated software, and industry best practices to bridge the gap between
+        theoretical understanding and practical execution.
+      </p>
+
+      <p>
+        By fostering discipline, innovation, confidence, and excellence, Zenithas prepares students and clients
+        to compete successfully in a fast-evolving technological landscape while delivering educational experiences
+        that inspire trust, satisfaction, and long-term success.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Zenithas Computer Academy. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
